@@ -1,0 +1,19 @@
+.wwebjs_auth
+node_modules
+.wwebjs_cache
+.env
+
+# Agent
+src/agent/indexer/data/*
+!src/agent/indexer/data/original-chat-history.example.txt
+src/agent/members.ts
+src/agent/cache/cache-messages.txt
+src/agent/rag/chunker/chunks_cache.json
+src/agent/rag/chunker/chunks_historico.json
+
+# api-lol
+src/api-lol/players.ts
+
+# Func-Bot
+src/func-bot/audios/**
+src/func-bot/stickers/**
