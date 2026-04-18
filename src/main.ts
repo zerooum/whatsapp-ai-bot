@@ -73,20 +73,16 @@ async function main(msg: Message): Promise<void> {
     }
   }
 
-  if (message.startsWith('!stalkear')) {
-    const trollName = message.split(' ')[1];
+  if (message.startsWith('!track')) {
+    const playerName = message.split(' ')[1];
     try {
-      const response = await stalkPlayer(trollName);
-      await chat.sendMessage(response);
-    } catch (error) {
-      console.log(error);
-    }
-  }
-
-  if (message === '!stalk') {
-    try {
-      const response = await stalkAll();
-      await chat.sendMessage(response);
+      if (playerName) {
+        const response = await stalkPlayer(playerName);
+        await chat.sendMessage(response);
+      } else {
+        const response = await stalkAll();
+        await chat.sendMessage(response);
+      }
     } catch (error) {
       console.log(error);
     }

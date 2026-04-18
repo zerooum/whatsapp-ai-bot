@@ -2,6 +2,6 @@ export const commands: string = `🤖 Hello, I'm the WhatsappBot. My commands ar
 
     🎵 !audio - sends a random audio
     🎨 !sticker - sends a random sticker
-    🔍 !stalk <name> - stalks a specific LoL player
-    👀 !stalkAll - stalks all group players
+    🔍 !track <name> - check a specific LoL player's game status
+    👀 !track - check all tracked players' game status
     🧠 !ai <message> - chat with the group's AI Mate`;
